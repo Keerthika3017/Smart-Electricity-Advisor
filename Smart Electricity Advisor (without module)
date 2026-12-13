@@ -1,3 +1,0 @@
-name=input("Appliance name:")
-watts=int(input("Power used in watts:"))
-hours=float(input("Hours used per unit"))
